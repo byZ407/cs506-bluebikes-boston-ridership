@@ -1,5 +1,7 @@
 # Predicting Bluebikes Ridership Using Weather and Temporal Features
 
+Presentation Youtube link: https://youtu.be/D7r-KOSUX9c
+
 ## Build and run
 
 Requires Python 3.13, pip, and GNU Make. Tested on Windows; GitHub Actions tests on Ubuntu.
